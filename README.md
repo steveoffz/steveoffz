@@ -1,9 +1,4 @@
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-
-  <img src="https://herokuapp.com" alt="Typing SVG" />
-</div>
-
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=First+line+of+text;Second+line+of+text)](https://git.io/typing-svg)
 ## 𝐇𝐞𝐥𝐥𝐨, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚌𝚘𝚍𝚎𝚛 />!
 
 ```yaml
