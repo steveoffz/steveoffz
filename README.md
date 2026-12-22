@@ -49,7 +49,7 @@ highlights:
 ## 🚀 Tech Stack
 
 ### Languages
-![Languages](https://skillicons.dev)
+![Languages]([https://skillicons.dev](https://camo.githubusercontent.com/bae40f2f736db42c5bb94cb0f9c84ef5af4eb2421d47c1a1ac0ea70f370f3a3c/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d6370702c632c70792c74732c6a732c63732c7068702c68746d6c2c637373))
 
 ### Tools, Frameworks & Platforms
 ![Tools](https://skillicons.dev)
