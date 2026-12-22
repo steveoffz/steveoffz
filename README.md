@@ -1,16 +1,55 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
 
-<!--
-**steveoffz/steveoffz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="https://herokuapp.com" alt="Typing SVG" />
+</div>
 
-Here are some ideas to get you started:
+## 𝐇𝐞𝐥𝐥𝐨, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚌𝚘𝚍𝚎𝚛 />!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```yaml
+nickname: steveoffz
+role: Python & C# Developer, Bot Architect & Server Administrator
+focus: Discord & Twitch Bots, Desktop Utilities, AI Voice Assistants & Game Server Systems
+
+experience:
+  - Production bot architectures for Discord, Twitch & Telegram (Python, asyncio, API integrations)
+  - AI voice pipeline integration (speech recognition, zero-latency command execution & PC control)
+  - Desktop client & GUI tool engineering (Python, C# / .NET, Windows automation)
+  - High-load Minecraft server infrastructure & network proxy management (Paper, Velocity)
+  - Custom Java plugin development & server-side mechanics
+
+languages:
+  - Python → Async bots (twitchio, discord.py), AI voice assistants, desktop clients & automation
+  - C#     → Windows desktop applications, system utilities & .NET tooling
+  - Java   → Custom Minecraft server plugins (Paper API) & game mechanics
+
+skills:
+  bots_and_ai:
+    - Event-driven Discord & Twitch bot engineering with real-time moderation and API calls
+    - Low-latency speech recognition (STT) & voice-controlled desktop automation
+    - Custom API wrappers, async event loops & background service scripting
+
+  desktop_and_tools:
+    - Windows desktop applications and frameless web-wrapper clients
+    - Background utilities, custom launchers & automated workflow scripts
+    - C# / .NET application architecture & system-level process control
+
+  server_infrastructure:
+    - Multi-server proxy routing & network configuration (Velocity)
+    - High-performance Minecraft server optimization (Paper 1.21)
+    - Custom plugin development, permissions, economy & anti-cheat configuration
+
+highlights:
+  - Built JARVIS: A low-latency Windows voice assistant capable of speech recognition and hands-free PC & application control
+  - Engineered Twitch & Discord Bots: Event-driven async Python bots featuring automated chat moderation, stream updates, and custom commands
+  - Developed Desktop Clients: Lightweight Windows wrappers and standalone utilities built with Python and C#
+  - Architected Game Server Networks: Configured and maintained multi-node Minecraft servers with custom plugins and proxy routing
+```
+
+## 🚀 Tech Stack
+
+### Languages
+![Languages](https://skillicons.dev)
+
+### Tools, Frameworks & Platforms
+![Tools](https://skillicons.dev)
